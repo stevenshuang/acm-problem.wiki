@@ -1,8 +1,10 @@
 # acm-problem wiki
 
 ## hdoj
-> [杭电](http://acm.hdu.edu.cn)
+> http://acm.hdu.edu.cn
+
 ## poj
-> [北大](http://poj.org)
+> http://poj.org
+
 ## Others algorithm
 > Record algorithm
